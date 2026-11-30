@@ -1,0 +1,10 @@
+.DS_Store
+._*
+.env
+.env.*
+.development-profile/
+node_modules/
+.build/
+*.tgz
+*.p12
+*.mobileprovision

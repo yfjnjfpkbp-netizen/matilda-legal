@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en-AU</string>
+	<key>CFBundleDisplayName</key>
+	<string>Matilda Legal</string>
+	<key>CFBundleExecutable</key>
+	<string>MatildaLegal</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.matildalegal.workspace.development</string>
+	<key>CFBundleName</key>
+	<string>MatildaLegal</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.productivity</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSHumanReadableCopyright</key>
+	<string>Isolated development prototype. Supplied Matilda SDKs remain UNLICENSED. No release or redistribution approval is implied.</string>
+</dict>
+</plist>
